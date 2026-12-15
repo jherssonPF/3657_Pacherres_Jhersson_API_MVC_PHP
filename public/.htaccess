@@ -1,0 +1,5 @@
+# Toda solicitud que no sea un archivo existente se envia a index.php (front controller)
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
